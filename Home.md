@@ -5,5 +5,8 @@ http://github.com
 http://cosmo.com
 
 
+(/images/foto.png)
+
+
 
 
