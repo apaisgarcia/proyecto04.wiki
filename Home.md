@@ -5,7 +5,7 @@ http://github.com
 http://cosmo.com
 
 
-/imágenes/foto.png
+home/alia/imágenes/foto.png
 
 
 
